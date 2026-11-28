@@ -5,13 +5,13 @@
     "name": "极简计算器",
     "description": "运行在小米手环与小米／红米手表上的 iOS 风格高对比极简计算器，100% 纯离线独立运行、零插件依赖。\n\n主要功能\n- 标准 / 科学 / 历史三视图切换：顶部三态胶囊共享同一表达式缓冲，抬腕单手即可完成日常速算与函数运算\n- 完整优先级与高精度引擎：支持括号、隐式乘法、iOS 语义百分比与实时预览，自动清理 IEEE-754 浮点尾差\n- 常用科学函数与角度制：内置 sin / cos / tan（DEG / RAD）、√、x²、xⁿ、ln、log、x!、1/x、π、e 与 Ans\n- 30 条本地历史纸带：自动记录历史算式与结果，点按卡片一键回填继续运算，支持一键清空\n- 双主题 ＋ 分机型正圆图标：历史页一键切换 OLED 极简黑 / 晨光纸白与按键轻震反馈；Pro 与手表采用 192×192 正圆、跑道屏采用 100×100 正圆图标",
     "preview": [
-      "media/astrobox_cover.png",
+      "media/astrobox_cover.jpg",
       "media/astrobox_preview_1.png",
       "media/astrobox_preview_2.png",
       "media/astrobox_preview_3.png"
     ],
     "icon": "media/logo_192x192_circle.png",
-    "cover": "media/astrobox_cover.png",
+    "cover": "media/astrobox_cover.jpg",
     "author": [
       {
         "name": "bandbbs_1803777",
